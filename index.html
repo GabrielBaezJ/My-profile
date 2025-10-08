@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./public/bootstrap-5.3.5-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <style>
+        body {
+          font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+          background-color: #f4f6f8;
+          color: #222;
+        }
+        .seccion {
+          display: none;
+          padding: 40px;
+        }
+        .seccion-activa {
+          display: block;
+        }
+        .navbar {
+          background: linear-gradient(90deg, #232526 0%, #414345 100%);
+          box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+        }
+        .navbar-brand, .nav-link {
+          color: #f8f9fa !important;
+          font-weight: 500;
+          letter-spacing: 0.5px;
+          transition: color 0.2s;
+        }
+        .navbar-brand:hover, .nav-link:hover {
+          color: #b3c6ff !important;
+        }
+        .nav-link.active {
+          color: #b3c6ff !important;
+          font-weight: 600;
+          border-bottom: 2px solid #b3c6ff;
+        }
+        main {
+          min-height: 70vh;
+          padding: 40px 0;
+        }
+        .card, .table {
+          border-radius: 12px;
+          box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+          background-color: #fff;
+        }
+        .card-title {
+          font-size: 1.2rem;
+          font-weight: 600;
+          color: #232526;
+        }
+        .card-text {
+          color: #444;
+          font-size: 1rem;
+        }
+        .btn-primary {
+          background: linear-gradient(90deg, #232526 0%, #b3c6ff 100%);
+          border: none;
+          font-weight: 500;
+          letter-spacing: 0.5px;
+        }
+        .btn-primary:hover {
+          background: linear-gradient(90deg, #b3c6ff 0%, #232526 100%);
+          color: #fff;
+        }
+        .table-dark {
+          background-color: #232526;
+          color: #f8f9fa;
+          border-radius: 12px;
+          overflow: hidden;
+        }
+        .table-dark th, .table-dark td {
+          border-color: #414345;
+        }
+        .accordion-button {
+          background-color: #f4f6f8;
+          color: #232526;
+          font-weight: 500;
+        }
+        .accordion-button:not(.collapsed) {
+          background-color: #b3c6ff;
+          color: #232526;
+        }
+        .accordion-body {
+          background-color: #fff;
+          color: #232526;
+        }
+        footer {
+          background: linear-gradient(90deg, #232526 0%, #414345 100%);
+          color: #f8f9fa;
+          font-size: 1rem;
+          letter-spacing: 0.5px;
+          border-top: 2px solid #b3c6ff;
+        }
+        img, video {
+          border-radius: 8px;
+          box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        audio {
+          margin-top: 8px;
+        }
+    </style>
+    <title>Portafolio</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Mi Portafolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" onclick="cargarPaginas('/paginas/inicio.html')" aria-current="page" href="#">inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" onclick="cargarPaginas('/paginas/Amigos.html')" href="#Amigos">Amigos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" onclick="cargarPaginas('/paginas/Estudios.html')" href="#Estudios">Estudios</a>
+                    </li>
+                    <li>
+                        <a class="nav-link" onclick="cargarPaginas('/paginas/Favoritos.html')" href="#Favoritos">Favoritos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" onclick="cargarPaginas('/paginas/Multimedia.html')" href="#Multimedia">Multimedia</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="contenido">
+        
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2025 Mi Portafolio. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="./public/bootstrap-5.3.5-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./public/js/cargar.js"></script>
+</body>
+</html>
